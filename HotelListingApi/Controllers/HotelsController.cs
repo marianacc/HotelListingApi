@@ -8,7 +8,7 @@ using System.Xml.Linq;
 namespace HotelListingApi.Controllers
 {
     [Route("api/[controller]")]
-    [ApiController]
+    [ApiController] 
     public class HotelsController : ControllerBase
     {
         public static List<Hotel> hotels = new List<Hotel>
