@@ -1,10 +1,42 @@
 @HotelListingApi_HostAddress = https://localhost:7182
 
+
+GET {{HotelListingApi_HostAddress}}/api/countries
+
+###
+
+@id=3
+GET {{HotelListingApi_HostAddress}}/api/countries/{{id}}
+
+###
+
+POST {{HotelListingApi_HostAddress}}/api/countries
+Content-Type: application/json
+
+{
+  //Country
+}
+
+###
+
+PUT {{HotelListingApi_HostAddress}}/api/countries/{{id}}
+Content-Type: application/json
+
+{
+  //Country
+}
+
+###
+
+DELETE {{HotelListingApi_HostAddress}}/api/countries/{{id}}
+
+###
+
 GET {{HotelListingApi_HostAddress}}/api/hotels
 
 ###
 
-@id=0
+@id=4
 GET {{HotelListingApi_HostAddress}}/api/hotels/{{id}}
 
 ###
@@ -13,28 +45,26 @@ POST {{HotelListingApi_HostAddress}}/api/hotels
 Content-Type: application/json
 
 {
-    "id": 1,
-    "name": "Ocean View",
-    "address": "456 Beach Rd",
-    "rating": 4.8
+  "Address": "12345",
+  "Rating": 45,
+  "CountyId": 3
 }
 
 ###
 
-@id=1
 PUT {{HotelListingApi_HostAddress}}/api/hotels/{{id}}
 Content-Type: application/json
 
 {
-    "id": 1,
-    "name": "Ocean View Road",
-    "address": "456 Beach Rd",
-    "rating": 4.8
+  "Id":4,
+  "Name": "Ocean Coral",
+  "Address": "Trelawny, Jamaica",
+  "Rating": 4.5,
+  "CountryId": 1
 }
 
 ###
 
-@id=1
 DELETE {{HotelListingApi_HostAddress}}/api/hotels/{{id}}
 
 ###
